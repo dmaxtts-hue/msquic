@@ -198,7 +198,7 @@ A flag indicating if the peer explicitly acknowledged the connection shutdown.
 
 `AppCloseInProgress`
 
-A flag indicating that the application called [ConnectionClose](ConnectionClose.md) on this connection.
+A flag indicating that the application called [ConnectionClose](https://www.google.com/search?q=ConnectionClose.md) on this connection.
 
 ## QUIC_CONNECTION_EVENT_LOCAL_ADDRESS_CHANGED
 
@@ -320,7 +320,7 @@ Value | Meaning
 
 ## QUIC_CONNECTION_EVENT_DATAGRAM_SEND_STATE_CHANGED
 
-This event indicates a state change for a previous unreliable datagram send via [DatagramSend](DatagramSend.md).
+This event indicates a state change for a previous unreliable datagram send via [DatagramSend](https://www.google.com/search?q=DatagramSend.md).
 
 ### SEND_STATE_CHANGED
 
@@ -328,7 +328,7 @@ Unreliable datagram send state is passed in the `SEND_STATE_CHANGED` struct/unio
 
 `ClientContext`
 
-The context pointer passed into [DatagramSend](DatagramSend.md) as `ClientSendContext`.
+The context pointer passed into [DatagramSend](https://www.google.com/search?q=DatagramSend.md) as `ClientSendContext`.
 
 `State`
 
@@ -336,7 +336,7 @@ The latest state for the sent datagram.
 
 Value | Meaning
 --- | ---
-**QUIC_DATAGRAM_SEND_SENT**<br>1 | Indicates the datagram has now been sent out on the network. This is the earliest the app may free the `Buffers` passed into [DatagramSend](DatagramSend.md).
+**QUIC_DATAGRAM_SEND_SENT**<br>1 | Indicates the datagram has now been sent out on the network. This is the earliest the app may free the `Buffers` passed into [DatagramSend](https://www.google.com/search?q=DatagramSend.md).
 **QUIC_DATAGRAM_SEND_LOST_SUSPECT**<br>2 | The sent datagram is suspected to be lost. If desired, the app could retransmit the data now.
 **QUIC_DATAGRAM_SEND_LOST_DISCARDED**<br>3 | The sent datagram is lost and no longer tracked by MsQuic.
 **QUIC_DATAGRAM_SEND_ACKNOWLEDGED**<br>4 | The sent datagram has been acknowledged.
@@ -357,7 +357,7 @@ The length of the `ResumptionState` buffer.
 
 `ResumptionState`
 
-The resumption ticket data previously sent to the client via [ConnectionSendResumptionTicket](ConnectionSendResumptionTicket.md).
+The resumption ticket data previously sent to the client via [ConnectionSendResumptionTicket](https://www.google.com/search?q=ConnectionSendResumptionTicket.md).
 
 ## QUIC_CONNECTION_EVENT_RESUMPTION_TICKET_RECEIVED
 
@@ -387,7 +387,7 @@ The peer certificate and related data is passed in the `PEER_CERTIFICATE_RECEIVE
 
 Pointer to a platform/TLS specific certificate. Valid only during the callback.
 
-If `QUIC_CREDENTIAL_FLAG_USE_PORTABLE_CERTIFICATES` was specified in the [QUIC_CREDENTIAL_CONFIG](QUIC_CREDENTIAL_CONFIG.md), this will be a `QUIC_BUFFER` containing the DER (binary) encoded remote X.509 certificate.
+If `QUIC_CREDENTIAL_FLAG_USE_PORTABLE_CERTIFICATES` was specified in the [QUIC\_CREDENTIAL\_CONFIG](https://www.google.com/search?q=QUIC_CREDENTIAL_CONFIG.md), this will be a `QUIC_BUFFER` containing the DER (binary) encoded remote X.509 certificate.
 
 `DeferredErrorFlags`
 
@@ -395,17 +395,17 @@ Bit flag of errors encountered when doing deferring validation of the certificat
 
 `DeferredStatus`
 
-Most severe error status when doing deferred validation of the certificate. Valid only with QUIC_CREDENTIAL_FLAG_DEFER_CERTIFICATE_VALIDATION flag specified upfront. Only supported with Schannel currently.
+Most severe error status when doing deferred validation of the certificate. Valid only with QUIC_CREDENTIAL_FLAG_DEFER_CERTIFICATE_VALIDATION flag specified upfront.
 
 `Chain`
 
 Pointer to a platform/TLS specific certificate chain. Valid only during the callback.
 
-If `QUIC_CREDENTIAL_FLAG_USE_PORTABLE_CERTIFICATES` was specified in the [QUIC_CREDENTIAL_CONFIG](QUIC_CREDENTIAL_CONFIG.md), this will be a `QUIC_BUFFER` containing the PKCS #7 DER (binary) encoded certificate chain.
+If `QUIC_CREDENTIAL_FLAG_USE_PORTABLE_CERTIFICATES` was specified in the [QUIC\_CREDENTIAL\_CONFIG](https://www.google.com/search?q=QUIC_CREDENTIAL_CONFIG.md), this will be a `QUIC_BUFFER` containing the PKCS #7 DER (binary) encoded certificate chain.
 
 ## QUIC_CONNECTION_EVENT_RELIABLE_RESET_NEGOTIATED
 
-**Preview feature**: This event is in [preview](../PreviewFeatures.md). It should be considered unstable and can be subject to breaking changes.
+**Preview feature**: This event is in [preview](https://www.google.com/search?q=..%2FPreviewFeatures.md). It should be considered unstable and can be subject to breaking changes.
 
 This event indicates the result of reliable reset negotiation. This is only indicated if QUIC_SETTINGS.ReliableResetEnabled is TRUE.
 
@@ -419,7 +419,7 @@ If TRUE, reliable reset has been negotiated.
 
 ## QUIC_CONNECTION_EVENT_ONE_WAY_DELAY_NEGOTIATED
 
-**Preview feature**: This event is in [preview](../PreviewFeatures.md). It should be considered unstable and can be subject to breaking changes.
+**Preview feature**: This event is in [preview](https://www.google.com/search?q=..%2FPreviewFeatures.md). It should be considered unstable and can be subject to breaking changes.
 
 This event indicates the result of one way delay negotiation. This is only indicated if QUIC_SETTINGS.OneWayDelayEnabled is TRUE.
 
@@ -437,7 +437,7 @@ If TRUE, receiving one-way delay timestamps has been negotiated.
 
 ## QUIC_CONNECTION_EVENT_NETWORK_STATISTICS
 
-**Preview feature**: This event is in [preview](../PreviewFeatures.md). It should be considered unstable and can be subject to breaking changes.
+**Preview feature**: This event is in [preview](https://www.google.com/search?q=..%2FPreviewFeatures.md). It should be considered unstable and can be subject to breaking changes.
 
 This event is only indicated if QUIC_SETTINGS.EnableNetStatsEvent is TRUE. This event indicates the latest network statistics generated during the QUIC protocol handling in the MsQuic library.
 
@@ -472,9 +472,9 @@ Estimated bandwidth
 
 # See Also
 
-[ConnectionOpen](ConnectionOpen.md)<br>
-[QUIC_CONNECTION_CALLBACK](QUIC_CONNECTION_CALLBACK.md)<br>
-[SetCallbackHandler](SetCallbackHandler.md)<br>
-[SetContext](SetContext.md)<br>
-[QUIC_CREDENTIAL_CONFIG](QUIC_CREDENTIAL_CONFIG.md)<br>
-[Preview Features](../PreviewFeatures.md)<br>
+[ConnectionOpen](https://www.google.com/search?q=ConnectionOpen.md)<br>
+[QUIC\_CONNECTION\_CALLBACK](https://www.google.com/search?q=QUIC_CONNECTION_CALLBACK.md)<br>
+[SetCallbackHandler](https://www.google.com/search?q=SetCallbackHandler.md)<br>
+[SetContext](https://www.google.com/search?q=SetContext.md)<br>
+[QUIC\_CREDENTIAL\_CONFIG](https://www.google.com/search?q=QUIC_CREDENTIAL_CONFIG.md)<br>
+[Preview Features](https://www.google.com/search?q=..%2FPreviewFeatures.md)<br>
